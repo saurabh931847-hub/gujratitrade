@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gujarati Trader – Learn the Stock Market in Gujarati</title>
+<meta name="claude:search" content="Landing page for Gujarati Trader, a Telegram community that teaches stock market and trading basics in Gujarati. Visitors read what is taught and tap a button to join the group. Yellow, green and charcoal look; also known as a stock market learning channel.">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3320670871464274');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3320670871464274&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Learn the stock market in Gujarati. Join the Gujarati Trader Telegram community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFDF6; --ink:#232323; --muted:#58554a; --yellow:#F5B800; --green:#1E8A3C; --line:#E6DFC8; --panel:#FFF6D6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#15140E;--ink:#F3EFE2;--muted:#B8B29E;--green:#4CC274;--line:#363320;--panel:#222010;}
+}
+:root[data-theme="dark"]{--bg:#15140E;--ink:#F3EFE2;--muted:#B8B29E;--green:#4CC274;--line:#363320;--panel:#222010;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind Vadodara","Noto Sans Gujarati","Shruti",system-ui,sans-serif;font-size:18px;line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+/* header */
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;text-decoration:none}
+.mark{width:48px;height:48px;border-radius:50%;background:var(--yellow);color:#232323;display:grid;place-items:center;font-size:26px;font-weight:700;border:2px solid #232323;flex:none}
+.brand b{color:var(--green)}
+.link{font-weight:600;font-size:16px;text-decoration:none;border-bottom:2px solid var(--yellow)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:#232323;font-weight:700;font-size:19px;text-decoration:none;padding:14px 26px;border-radius:6px;border:2px solid #232323;box-shadow:4px 4px 0 #232323;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #232323}
+.btn svg{width:22px;height:22px;flex:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{border-color:#F3EFE2;box-shadow:4px 4px 0 #F3EFE2}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:36px 0 64px}
+.hero h1{margin:0 0 6px;font-size:clamp(40px,7vw,76px);line-height:1.12;font-weight:700;letter-spacing:-.01em}
+.strip{display:inline-block;background:var(--yellow);color:#232323;font-weight:700;font-size:clamp(18px,2.6vw,24px);padding:4px 16px;margin:10px 0 22px}
+.hero p{max-width:34em;color:var(--muted);margin:0 0 28px}
+.note{margin-top:14px;font-size:15px;color:var(--muted)}
+.chart{width:100%;height:auto;display:block}
+
+/* sections */
+section{padding:56px 0;border-top:2px solid var(--line)}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.25;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:36em}
+.topics{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.topics li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.topics strong{font-size:21px;color:var(--green)}
+.topics span{color:var(--muted)}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:18px;max-width:640px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;display:grid;place-items:center;font-size:20px}
+.steps b{display:block}
+.cta{background:var(--panel);border:2px solid var(--line);padding:36px 28px;text-align:left}
+.cta h2{margin-bottom:18px}
+.disclaimer{font-size:14.5px;color:var(--muted);padding:28px 0 96px;border-top:2px solid var(--line)}
+.disclaimer p{max-width:60em;margin:0 0 8px}
+
+/* sticky mobile bar */
+.bar{display:none}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero{grid-template-columns:1fr;gap:20px;padding-top:12px}
+  .chart{max-width:260px}
+  .topics li{grid-template-columns:1fr}
+  .link{display:none}
+  .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bg);border-top:2px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+  .bar .btn{width:100%;justify-content:center;font-size:18px}
+}
+.btn-sub{background:#1E8A3C;color:#fff;margin:10px 0 0 12px}
+.hero .btn:not(.btn-sub),.cta .btn:not(.btn-sub){animation:zoom 2.2s ease-in-out infinite}
+.btn:hover{animation-play-state:paused}
+@keyframes zoom{50%{transform:scale(1.07)}}
+@keyframes float{50%{transform:translateY(-16px)}}
+@keyframes grow{50%{transform:scaleY(1.2)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+.chart{animation:float 5s ease-in-out infinite}
+.chart rect{transform-box:fill-box;transform-origin:50% 100%;animation:grow 3s ease-in-out infinite}
+.chart rect:nth-of-type(2){animation-delay:.4s}.chart rect:nth-of-type(3){animation-delay:.8s}.chart rect:nth-of-type(4){animation-delay:1.2s}
+.marquee{overflow:hidden;border-top:2px solid var(--line);padding:16px 0}
+.track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.grp{display:flex;gap:12px;padding-right:12px}
+.chip{padding:8px 20px;border-radius:999px;font-weight:700;font-size:17px;white-space:nowrap;color:#fff;background:#1E8A3C}
+.chip:nth-child(5n+1){background:#F5B800;color:#232323}
+.chip:nth-child(5n+2){background:#E4572E}
+.chip:nth-child(5n+3){background:#2E86DE}
+.chip:nth-child(5n+4){background:#8E44AD}
+.topics li{transition:transform .2s,background .2s}
+.topics li:hover{transform:scale(1.02);background:var(--panel)}
+.topics li:nth-child(5n+1) strong{color:#C98F00}.topics li:nth-child(5n+2) strong{color:#E4572E}.topics li:nth-child(5n+3) strong{color:#2E86DE}.topics li:nth-child(5n+4) strong{color:#8E44AD}
+@media (max-width:760px){.btn-sub{margin-left:0}}
+:root{--edge:#111111}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--edge:#F3EFE2}}
+:root[data-theme="dark"]{--edge:#F3EFE2}
+:root .hero .btn{background:#E10600;color:#fff;border-color:var(--edge);box-shadow:4px 4px 0 var(--edge)}
+:root .hero .btn:hover{box-shadow:2px 2px 0 var(--edge)}
+:root .cta .btn{background:#111111;color:#fff;border-color:#E10600;box-shadow:4px 4px 0 #E10600}
+:root .cta .btn:hover{box-shadow:2px 2px 0 #E10600}
+:root .bar .btn{background:#fff;color:#111111;border-color:#E10600;box-shadow:none}
+@media (prefers-reduced-motion: reduce){.btn{transition:none}html{scroll-behavior:auto}*{animation:none!important}.marquee{overflow-x:auto}.grp+.grp{display:none}.topics li{transition:none}}
+.logo{width:56px;height:56px;border-radius:50%;display:block;flex:none;border:2px solid var(--line);background:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top"><img class="logo" src="data:image/jpeg;base64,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" alt="Gujarati Trader logo" width="56" height="56"><span>Gujarati <b>Trader</b></span></a>
+    <a class="link" href="https://t.me/+jFVu20Q4WR5hNTk1" target="_blank" rel="noopener">Join on Telegram</a>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Learn the stock market in Gujarati</h1>
+        <span class="strip">શીખો શેર બજાર ગુજરાતીમાં</span>
+        <p>Market basics, chart reading and trading discipline, explained step by step in simple Gujarati. Join our Telegram community and learn in the language you think in.</p>
+        <a class="btn" href="https://t.me/+jFVu20Q4WR5hNTk1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.2 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13 1.9 11.5c-1-.3-1-1 .2-1.5L20.4 2.9c.9-.3 1.6.2 1.5 1.3Z"/></svg> Join on Telegram</a>
+        <div class="note">Opens in the Telegram app or Telegram Web.</div>
+      </div>
+      <svg class="chart" viewBox="0 0 220 220" role="img" aria-label="Rising candlestick chart with an upward green arrow">
+        <g stroke-width="3" stroke-linecap="round">
+          <line x1="30" y1="150" x2="30" y2="190" stroke="#232323" class="wick"/>
+          <line x1="75" y1="120" x2="75" y2="175" stroke="#232323" class="wick"/>
+          <line x1="120" y1="90" x2="120" y2="150" stroke="#232323" class="wick"/>
+          <line x1="165" y1="55" x2="165" y2="125" stroke="#232323" class="wick"/>
+        </g>
+        <rect x="16" y="160" width="28" height="24" rx="3" fill="#F5B800"/>
+        <rect x="61" y="132" width="28" height="32" rx="3" fill="#1E8A3C"/>
+        <rect x="106" y="102" width="28" height="36" rx="3" fill="#F5B800"/>
+        <rect x="151" y="68" width="28" height="44" rx="3" fill="#1E8A3C"/>
+        <path d="M14 120 L78 84 L118 58 L190 22" fill="none" stroke="#1E8A3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M168 18 L194 18 L194 44" fill="none" stroke="#1E8A3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="8" y1="200" x2="212" y2="200" stroke="#F5B800" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="marquee" aria-label="Topics covered"><div class="track"><div class="grp"><span class="chip">Market basics</span><span class="chip">Candlestick charts</span><span class="chip">Risk management</span><span class="chip">Trading psychology</span><span class="chip">Nifty &amp; Sensex</span><span class="chip">IPO basics</span><span class="chip">Stop-loss</span><span class="chip">Market news</span></div><div class="grp" aria-hidden="true"><span class="chip">Market basics</span><span class="chip">Candlestick charts</span><span class="chip">Risk management</span><span class="chip">Trading psychology</span><span class="chip">Nifty &amp; Sensex</span><span class="chip">IPO basics</span><span class="chip">Stop-loss</span><span class="chip">Market news</span></div></div></div>
+
+    <section aria-labelledby="learn">
+      <h2 id="learn">What you will learn</h2>
+      <p class="lead">Clear lessons without heavy jargon.</p>
+      <ul class="topics">
+        <li><strong>Stock market basics</strong><span>What shares, Nifty, Sensex and an IPO are, and how buying and selling works.</span></li>
+        <li><strong>Charts and candlesticks</strong><span>How to read price charts, candlesticks, support and resistance.</span></li>
+        <li><strong>Risk management</strong><span>Position size and stop-loss, so one bad trade does not hurt your savings.</span></li>
+        <li><strong>Trading psychology</strong><span>Staying disciplined when fear and greed push you to act.</span></li>
+        <li><strong>Market news</strong><span>Understanding market news and what it can mean for prices.</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="join">
+      <h2 id="join">How to join</h2>
+      <p class="lead">Three steps, about a minute.</p>
+      <ol class="steps">
+        <li><div><b>Tap the Telegram button</b>It opens our invite link.</div></li>
+        <li><div><b>Open Telegram</b>Use the app on your phone or Telegram Web on a computer. Install it first if you do not have it.</div></li>
+        <li><div><b>Tap Join and start learning</b>Read the pinned messages to see how the group works.</div></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="start">
+      <div class="cta">
+        <h2 id="start">Start learning today</h2>
+        <a class="btn" href="https://t.me/+jFVu20Q4WR5hNTk1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.2 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13 1.9 11.5c-1-.3-1-1 .2-1.5L20.4 2.9c.9-.3 1.6.2 1.5 1.3Z"/></svg> Join on Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="disclaimer">
+    <p><b>Disclaimer:</b> Gujarati Trader shares content for education only. Nothing here is investment advice or a recommendation to buy or sell any security. Trading in the stock market carries risk, and you can lose money. Speak to a SEBI-registered adviser before you invest.</p>
+    <p>© 2026 Gujarati Trader</p>
+  </footer>
+</div>
+
+<div class="bar"><a class="btn" href="https://t.me/+jFVu20Q4WR5hNTk1" target="_blank" rel="noopener">Join on Telegram</a></div>
+<script>
+document.querySelectorAll('a[href*="t.me"]').forEach(function(a){
+  a.addEventListener('click',function(){
+    try{ if(window.fbq){ fbq('track','Subscribe'); } }catch(e){}
+  });
+});
+</script>
+</body>
+</html>
